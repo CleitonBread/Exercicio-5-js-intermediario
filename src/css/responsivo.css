@@ -1,0 +1,24 @@
+@media(max-width:1363px){
+    .conteudo-principal .imagem-painel{
+        justify-content: center;
+    }
+    .conteudo-principal .imagem-painel .fundo-branco{
+        margin: 0;
+        height: 80vh;
+        width: 30vw;
+    }
+}
+
+@media(max-width:650px){
+    .conteudo-principal .imagem-painel .fundo-branco{
+        height: 80vh;
+        width: 50vw;
+    }
+}
+
+@media(max-width:425px){
+    .conteudo-principal .imagem-painel .fundo-branco{
+        height: 85vh;
+        width: 60vw;
+    }
+}
